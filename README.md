@@ -1,5 +1,5 @@
 # Garage-Workflow
-Garage Workflow is an application based on VB.NET done with Ahmad Al Shara
+GarageFlow is a Windows Forms application developed in VB.NET and SQL Server with Ahmad Al Shara. It manages end-to-end automotive repair shop operations, featuring role-based login, appointment scheduling, repair order tracking, inventory management, dashboard statistics, and Excel report generation.
  All codes written inside these files are written by us
                                       Ahmad Alshara (Heratics) and Odai Maali
 
