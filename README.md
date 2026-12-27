@@ -10,7 +10,7 @@ All code in this repository was written by **Ahmad Al Shara (Heratics)** and **O
 
 Copyright (c) 2026 Ahmad Al Shara and Odai Maali. All rights reserved.
 
-This source code and all associated files are the proprietary property of Ahmad Al Shara and Odai Maali. Permission is granted to view this repository and its contents for educational and evaluation purposes only.
+This source code and all associated files are the proprietary property of Ahmad Alshara and Odai Maali. Permission is granted to view this repository and its contents for educational and evaluation purposes only.
 
 **You may not:**
 * Copy, reproduce, or redistribute any portion of this code.
